@@ -37246,8 +37246,9 @@ suite_install(
 packages needed for Giotto to run.
 - `suite_deps`: logical. Whether to install any potential Giotto Suite
 dependency modules
-- `ref`: character. Currently one of "main", "R4.4.0", "R4.1.0", "dev", or
-"disk". These determine which branches to install. See details.
+- `ref`: character. Currently one of "main", "R4.4.0", "R4.1.0", "dev",
+"disk", or "disk_full". These determine which branches to install. See
+details.
 - `dry_run`: logical. When `TRUE`, only print the install commands instead
 of actually running them.
 - `install_arrow`: logical or `NULL`. Whether to (re)install *arrow* with
@@ -37270,6 +37271,9 @@ if (FALSE) {
 
     # install the on-disk build set
     suite_install("GiottoDisk", ref = "disk", install_arrow = TRUE)
+
+    # install the whole on-disk pipeline, with the viewer and speed-ups
+    suite_install(ref = "disk_full", install_arrow = TRUE)
 
     # install ONLY Giotto, ignoring module dependencies
     # (i.e. GiottoVisuals, GiottoClass, etc)

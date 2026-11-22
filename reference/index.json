@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T06:04:46Z",
+  "generated_at": "2026-11-22T06:04:52Z",
   "packages": [
     {
       "name": "Giotto",
@@ -18,7 +18,7 @@
     {
       "name": "GiottoUtils",
       "title": "Giotto Suite Utilities",
-      "version": "0.2.9",
+      "version": "0.2.10",
       "n_functions": 59,
       "n_vignettes": 1
     },
