@@ -1,6 +1,6 @@
 # Function Reference TOC
 
-Generated 2026-11-22 06:04 UTC. 688 functions across 4 packages.
+Generated 2026-11-29 06:05 UTC. 689 functions across 4 packages.
 
 | Package | Function | Title |
 |---|---|---|
@@ -601,6 +601,7 @@ giottoLargeImage object |
 | GiottoUtils | [`prev_call`](GiottoUtils/functions/prev_call.md) | Previous calls |
 | GiottoUtils | [`print_list`](GiottoUtils/functions/print_list.md) | Pretty print formatting for lists and vectors |
 | GiottoUtils | [`py_active_env`](GiottoUtils/functions/py_active_env.md) | Active python environment |
+| GiottoUtils | [`py_run`](GiottoUtils/functions/py_run.md) | Run a Python tool in a worker R session |
 | GiottoUtils | [`random_seed`](GiottoUtils/functions/random_seed.md) | Set a random seed |
 | GiottoUtils | [`read_colmatch`](GiottoUtils/functions/read_colmatch.md) | Fread specific rows based on column matches |
 | GiottoUtils | [`reexports`](GiottoUtils/functions/reexports.md) | Objects exported from other packages |

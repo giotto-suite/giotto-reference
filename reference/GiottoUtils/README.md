@@ -2,7 +2,7 @@
 
 *Source:* https://github.com/giotto-suite/GiottoUtils (ref: `main`)  
 *Title:* Giotto Suite Utilities  
-*Version:* 0.2.10
+*Version:* 0.2.11
 
 Utility functions and imports for Giotto Suite.
 
@@ -10,7 +10,7 @@ Utility functions and imports for Giotto Suite.
 
 - [print_formatting](vignettes/print_formatting.Rmd)
 
-## Functions (59)
+## Functions (60)
 
 - [`check_github_suite_ver`](functions/check_github_suite_ver.md) — Check for updates to Giotto Suite
 - [`color_tag`](functions/color_tag.md) — Colorize print text
@@ -53,6 +53,7 @@ Utility functions and imports for Giotto Suite.
 - [`prev_call`](functions/prev_call.md) — Previous calls
 - [`print_list`](functions/print_list.md) — Pretty print formatting for lists and vectors
 - [`py_active_env`](functions/py_active_env.md) — Active python environment
+- [`py_run`](functions/py_run.md) — Run a Python tool in a worker R session
 - [`random_seed`](functions/random_seed.md) — Set a random seed
 - [`read_colmatch`](functions/read_colmatch.md) — Fread specific rows based on column matches
 - [`reexports`](functions/reexports.md) — Objects exported from other packages

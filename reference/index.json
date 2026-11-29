@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T06:04:52Z",
+  "generated_at": "2026-11-29T06:05:10Z",
   "packages": [
     {
       "name": "Giotto",
@@ -18,8 +18,8 @@
     {
       "name": "GiottoUtils",
       "title": "Giotto Suite Utilities",
-      "version": "0.2.10",
-      "n_functions": 59,
+      "version": "0.2.11",
+      "n_functions": 60,
       "n_vignettes": 1
     },
     {
@@ -4188,6 +4188,13 @@
       "title": "Active python environment",
       "aliases": "py_active_env",
       "file": "reference/GiottoUtils/functions/py_active_env.md"
+    },
+    {
+      "package": "GiottoUtils",
+      "name": "py_run",
+      "title": "Run a Python tool in a worker R session",
+      "aliases": ["py_run", "py_result", "py_run_cli"],
+      "file": "reference/GiottoUtils/functions/py_run.md"
     },
     {
       "package": "GiottoUtils",
