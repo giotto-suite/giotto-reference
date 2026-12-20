@@ -1,6 +1,6 @@
 # Function Reference TOC
 
-Generated 2026-12-13 06:06 UTC. 689 functions across 4 packages.
+Generated 2026-12-20 06:04 UTC. 689 functions across 4 packages.
 
 | Package | Function | Title |
 |---|---|---|
